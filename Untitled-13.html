@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onikuma Gaming | Official Site</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Permanent+Marker&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --pink-onikuma: #ff007f;
+            --dark-bg: #0a0a0a;
+            --card-bg: #151515;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--dark-bg);
+            background-image: radial-gradient(#1a1a1a 1px, transparent 1px);
+            background-size: 25px 25px;
+            color: white;
+            font-family: 'Rajdhani', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* --- NAVEGACIÓN --- */
+        nav {
+            background: rgba(0,0,0,0.95);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 2px solid var(--pink-onikuma);
+        }
+        nav ul { display: flex; justify-content: center; list-style: none; gap: 30px; margin: 0; padding: 0; }
+        nav a { color: white; text-decoration: none; font-family: 'Orbitron', sans-serif; font-size: 0.9rem; transition: 0.3s; }
+        nav a:hover { color: var(--pink-onikuma); }
+
+        /* --- BANNER PRINCIPAL (PNG CENTRADO, TEXTO IZQUIERDA) --- */
+        .hero-banner {
+            position: relative;
+            height: 550px;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('banner.png') no-repeat center center;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            border-bottom: 5px solid var(--pink-onikuma);
+        }
+
+        .banner-content { width: 100%; max-width: 1200px; margin: auto; padding: 0 40px; }
+
+        .gamer-text h1 {
+            font-family: 'Permanent Marker', cursive;
+            font-size: clamp(3rem, 8vw, 5rem);
+            color: white;
+            margin: 0;
+            text-shadow: 4px 4px 0px var(--pink-onikuma);
+            transform: rotate(-2deg);
+            text-align: left; /* Alineado a la izquierda como pediste */
+        }
+
+        .gamer-text p {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.4rem;
+            color: var(--pink-onikuma);
+            background: rgba(0, 0, 0, 0.8);
+            display: inline-block;
+            padding: 5px 15px;
+            margin-top: 15px;
+            border: 1px solid var(--pink-onikuma);
+        }
+
+        /* --- SECCIÓN MARCA (LOGO, MISIÓN, VISIÓN DEBAJO) --- */
+        .brand-section { padding: 80px 0; background: #050505; border-bottom: 1px solid #111; }
+        .container { max-width: 1100px; margin: auto; padding: 0 20px; }
+        
+        .info-box { background: rgba(20, 20, 20, 0.8); border-left: 4px solid var(--pink-onikuma); padding: 25px; margin-bottom: 25px; }
+
+        /* --- GRID DE PRODUCTOS COMPLETO --- */
+        .grid-productos { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+            gap: 25px; 
+            margin-top: 40px; 
+        }
+        .card { background: var(--card-bg); border-radius: 5px; border: 1px solid #222; overflow: hidden; transition: 0.3s; text-align: center; }
+        .card:hover { border-color: var(--pink-onikuma); transform: translateY(-5px); box-shadow: -5px 5px 0px var(--pink-onikuma); }
+        .card img { width: 100%; height: 220px; object-fit: cover; }
+        .card h3 { font-family: 'Orbitron'; color: var(--pink-onikuma); font-size: 1.1rem; margin: 15px 0; }
+
+        /* --- MEDIA CENTER (3 VIDEOS) --- */
+        .grid-videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; margin-top: 40px; }
+        .v-box { background: #111; padding: 15px; border: 1px solid #333; border-radius: 8px; }
+        video, iframe { width: 100%; border-radius: 4px; aspect-ratio: 16/9; }
+
+        /* --- CONTACTO --- */
+        .contacto-section { padding: 80px 0; background: #080808; }
+        form { display: flex; flex-direction: column; gap: 15px; max-width: 600px; margin: auto; }
+        input, textarea { background: #111; border: 1px solid #333; padding: 15px; color: white; font-family: 'Rajdhani'; font-size: 1rem; }
+        input:focus, textarea:focus { border-color: var(--pink-onikuma); outline: none; }
+        button { background: var(--pink-onikuma); color: white; border: none; padding: 18px; font-family: 'Orbitron'; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        button:hover { background: white; color: var(--pink-onikuma); box-shadow: 0 0 20px white; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#videos">Media</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero-banner">
+        <div class="banner-content">
+            <div class="gamer-text">
+                <h1>DOMINA EL JUEGO</h1>
+                <p>ONIKUMA ELITE GEAR</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="brand-section">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px; align-items: center;">
+                <div>
+                    <div class="info-box">
+                        <h3 style="color: var(--pink-onikuma); font-family: 'Orbitron'; margin-top: 0;">Misión</h3>
+                        <p style="font-size: 1.1rem;">Equipar a los gamers con tecnología de alta precisión y un diseño disruptivo para alcanzar el máximo nivel competitivo.</p>
+                    </div>
+                    <div class="info-box">
+                        <h3 style="color: var(--pink-onikuma); font-family: 'Orbitron'; margin-top: 0;">Visión</h3>
+                        <p style="font-size: 1.1rem;">Ser la marca líder que defina la estética y el rendimiento en los setups de todo el mundo.</p>
+                    </div>
+                </div>
+                <div style="text-align: center;">
+                    <img src="Onikuma Logo.jpg" alt="Logo" style="width: 100%; max-width: 350px; filter: drop-shadow(0 0 20px var(--pink-onikuma));">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="productos" class="container" style="padding: 80px 20px;">
+        <h2 style="font-family: 'Orbitron'; text-align: center;">Catálogo Elite</h2>
+        <div class="grid-productos">
+            <div class="card"><img src="Onikuma G32.webp" alt="G32"><h3>Teclado G32 RGB</h3></div>
+            <div class="card"><img src="Onikuma MT707.webp" alt="MT707"><h3>Teclado Sakura MT707</h3></div>
+            <div class="card"><img src="Onikuma CW902.jpg" alt="CW902"><h3>Mouse CW902</h3></div>
+            <div class="card"><img src="Onikuma Cw925.webp" alt="CW925"><h3>Mouse Advanced CW925</h3></div>
+            <div class="card"><img src="Onikuma K10.jpg" alt="K10"><h3>Headset K10 Pro</h3></div>
+            <div class="card"><img src="Onikuma GT808.jpg" alt="GT808"><h3>Headset GT808</h3></div>
+            <div class="card"><img src="Onikuma T27.webp" alt="T27"><h3>Earbuds T27</h3></div>
+            <div class="card"><img src="Onikuma T32.jpg" alt="T32"><h3>Earbuds Sport T32</h3></div>
+        </div>
+    </section>
+
+    <section id="videos" class="container" style="padding: 0 20px 80px;">
+        <h2 style="font-family: 'Orbitron'; text-align: center;">Media Center</h2>
+        <div class="grid-videos">
+            <div class="v-box">
+                <video controls><source src="video_k15.mp4" type="video/mp4"></video>
+                <h3 style="font-family: 'Orbitron'; color: var(--pink-onikuma); text-align: center;">K15 Showcase</h3>
+            </div>
+            <div class="v-box">
+                <iframe src="https://www.youtube.com/embed/KyxgtazNusY" allowfullscreen></iframe>
+                <h3 style="font-family: 'Orbitron'; color: var(--pink-onikuma); text-align: center;">GT 808 Review</h3>
+            </div>
+            <div class="v-box">
+                <iframe src="https://www.youtube.com/embed/esZgyePD5T0" allowfullscreen></iframe>
+                <h3 style="font-family: 'Orbitron'; color: var(--pink-onikuma); text-align: center;">X91 Lighting</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto-section">
+        <div class="container">
+            <h2 style="font-family: 'Orbitron'; text-align: center;">Contáctanos</h2>
+            <form action="#">
+                <input type="text" placeholder="Tu Gamertag / Nombre" required>
+                <input type="email" placeholder="Correo Electrónico" required>
+                <textarea rows="5" placeholder="¿Cómo podemos mejorar tu setup?"></textarea>
+                <button type="submit">ENVIAR SOLICITUD</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 40px; color: #444;">
+        <p>&copy; 2026 Onikuma Gaming | Periféricos de Alto Rendimiento</p>
+    </footer>
+
+</body>
+</html>
